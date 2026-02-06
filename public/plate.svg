@@ -1,0 +1,18 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="42" fill="#FFFFFF" stroke="#D4C5B0" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="34" fill="#FAFAF9" stroke="#E0D9C8" stroke-width="1.5"/>
+  
+  <g transform="translate(25, 30) rotate(-35, 10, 40)">
+    <rect x="8" y="40" width="4" height="50" rx="2" fill="#A0826D"/>
+    <rect x="6" y="35" width="2" height="8" rx="1" fill="#A0826D"/>
+    <rect x="9" y="35" width="2" height="8" rx="1" fill="#A0826D"/>
+    <rect x="12" y="35" width="2" height="8" rx="1" fill="#A0826D"/>
+  </g>
+  
+  <g transform="translate(75, 30) rotate(35, 10, 40)">
+    <rect x="8" y="40" width="4" height="50" rx="2" fill="#A0826D"/>
+    <path d="M 7 32 L 10 20 L 13 32 Z" fill="#B8A890"/>
+  </g>
+  
+  <ellipse cx="60" cy="100" rx="40" ry="4" fill="#000000" opacity="0.08"/>
+</svg>

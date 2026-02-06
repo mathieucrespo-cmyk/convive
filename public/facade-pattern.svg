@@ -1,0 +1,103 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="brasserie-sketch" x="0" y="0" width="1200" height="800" patternUnits="userSpaceOnUse">
+      
+      <!-- Brasserie Parisienne - Style dessin à la main -->
+      <g opacity="0.15" stroke="#8B7355" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        
+        <!-- Bâtiment principal -->
+        <path d="M 150 250 L 150 600 L 550 600 L 550 250 Z" stroke-width="3" fill="#F5EFE7"/>
+        
+        <!-- Toit mansardé -->
+        <path d="M 140 250 L 350 150 L 560 250" stroke-width="2.5"/>
+        <path d="M 200 250 L 200 180 M 270 210 L 270 165 M 340 195 L 340 155 M 410 210 L 410 165 M 480 250 L 480 180" stroke-width="1.5"/>
+        
+        <!-- Fenêtres étage -->
+        <rect x="180" y="280" width="60" height="80" stroke-width="2"/>
+        <line x1="210" y1="280" x2="210" y2="360" stroke-width="1.5"/>
+        <line x1="180" y1="320" x2="240" y2="320" stroke-width="1.5"/>
+        
+        <rect x="270" y="280" width="60" height="80" stroke-width="2"/>
+        <line x1="300" y1="280" x2="300" y2="360" stroke-width="1.5"/>
+        <line x1="270" y1="320" x2="330" y2="320" stroke-width="1.5"/>
+        
+        <rect x="360" y="280" width="60" height="80" stroke-width="2"/>
+        <line x1="390" y1="280" x2="390" y2="360" stroke-width="1.5"/>
+        <line x1="360" y1="320" x2="420" y2="320" stroke-width="1.5"/>
+        
+        <rect x="450" y="280" width="60" height="80" stroke-width="2"/>
+        <line x1="480" y1="280" x2="480" y2="360" stroke-width="1.5"/>
+        <line x1="450" y1="320" x2="510" y2="320" stroke-width="1.5"/>
+        
+        <!-- Balcon en fer forgé -->
+        <path d="M 170 380 L 530 380" stroke-width="2.5"/>
+        <circle cx="190" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="220" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="250" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="280" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="310" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="340" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="370" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="400" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="430" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="460" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="490" cy="385" r="3" fill="#8B7355"/>
+        <circle cx="520" cy="385" r="3" fill="#8B7355"/>
+        
+        <!-- Store de la brasserie -->
+        <path d="M 160 430 Q 350 445 540 430" stroke-width="3" stroke="#C84B31"/>
+        <path d="M 165 430 L 165 440 M 185 432 L 185 442 M 205 434 L 205 444 M 225 436 L 225 446 M 245 438 L 245 448 M 265 440 L 265 450 M 285 442 L 285 452 M 305 443 L 305 453 M 325 444 L 325 454 M 345 444 L 345 454 M 365 444 L 365 454 M 385 443 L 385 453 M 405 442 L 405 452 M 425 440 L 425 450 M 445 438 L 445 448 M 465 436 L 465 446 M 485 434 L 485 444 M 505 432 L 505 442 M 525 430 L 525 440 M 535 430 L 535 440" stroke-width="1.5" stroke="#C84B31"/>
+        
+        <!-- Enseigne "BRASSERIE" -->
+        <rect x="250" y="400" width="200" height="25" stroke-width="2" fill="#C84B31" opacity="0.3"/>
+        <text x="350" y="418" font-family="serif" font-size="16" text-anchor="middle" fill="#8B7355" font-weight="bold" opacity="0.4">BRASSERIE</text>
+        
+        <!-- Grandes fenêtres vitrées rez-de-chaussée -->
+        <rect x="170" y="450" width="85" height="140" stroke-width="2.5"/>
+        <line x1="212" y1="450" x2="212" y2="590" stroke-width="2"/>
+        <line x1="170" y1="520" x2="255" y2="520" stroke-width="2"/>
+        
+        <!-- Porte d'entrée -->
+        <rect x="275" y="450" width="70" height="140" stroke-width="2.5"/>
+        <circle cx="335" cy="520" r="4" fill="#8B7355"/>
+        <path d="M 280 455 Q 310 460 340 455" stroke-width="1.5"/>
+        
+        <!-- Grandes fenêtres vitrées droite -->
+        <rect x="365" y="450" width="85" height="140" stroke-width="2.5"/>
+        <line x1="407" y1="450" x2="407" y2="590" stroke-width="2"/>
+        <line x1="365" y1="520" x2="450" y2="520" stroke-width="2"/>
+        
+        <rect x="470" y="450" width="70" height="140" stroke-width="2.5"/>
+        <line x1="505" y1="450" x2="505" y2="590" stroke-width="2"/>
+        <line x1="470" y1="520" x2="540" y2="520" stroke-width="2"/>
+        
+        <!-- Détails décoratifs -->
+        <path d="M 150 430 L 160 430 M 540 430 L 550 430" stroke-width="2"/>
+        <circle cx="155" cy="430" r="5" fill="none" stroke-width="1.5"/>
+        <circle cx="545" cy="430" r="5" fill="none" stroke-width="1.5"/>
+        
+        <!-- Ombres et textures au sol -->
+        <path d="M 150 600 L 200 620 L 500 620 L 550 600" stroke-width="1" opacity="0.3"/>
+        
+      </g>
+      
+      <!-- Deuxième brasserie (décalée, plus petite) -->
+      <g opacity="0.12" stroke="#8B7355" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(700, 100)">
+        <path d="M 100 300 L 100 600 L 400 600 L 400 300 Z" stroke-width="2.5" fill="#F5EFE7"/>
+        <path d="M 95 300 L 250 220 L 405 300" stroke-width="2"/>
+        
+        <rect x="130" y="330" width="50" height="70" stroke-width="2"/>
+        <rect x="210" y="330" width="50" height="70" stroke-width="2"/>
+        <rect x="290" y="330" width="50" height="70" stroke-width="2"/>
+        
+        <path d="M 110 450 Q 250 462 390 450" stroke-width="2.5" stroke="#C84B31"/>
+        <rect x="120" y="480" width="70" height="115" stroke-width="2"/>
+        <rect x="210" y="480" width="60" height="115" stroke-width="2"/>
+        <rect x="290" y="480" width="70" height="115" stroke-width="2"/>
+      </g>
+      
+    </pattern>
+  </defs>
+  
+  <rect width="1200" height="800" fill="url(#brasserie-sketch)"/>
+</svg>

@@ -1,65 +1,125 @@
-import Image from "next/image";
+'use client';
+
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 
 export default function Home() {
+  const router = useRouter();
+  const [date, setDate] = useState('');
+  const [heure, setHeure] = useState('20:00');
+  const [personnes, setPersonnes] = useState('2 personnes');
+  const [arrondissement, setArrondissement] = useState('');
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const params = new URLSearchParams({
+      date: date || new Date().toISOString().split('T')[0],
+      heure,
+      personnes,
+      arrondissement
+    });
+    router.push(`/resultats?${params.toString()}`);
+  };
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <div className="container">
+      <header className="header">
+        <h1 className="logo">CONVIVE</h1>
+        <p className="baseline">Dites-nous quand, nous vous dirons où</p>
+      </header>
+
+      <div className="search-card">
+        <h2 className="search-title">Trouvez votre table disponible</h2>
+        
+        <form onSubmit={handleSubmit}>
+          <div className="form-group">
+            <label className="form-label">Date</label>
+            <input 
+              type="date" 
+              className="form-input"
+              value={date}
+              onChange={(e) => setDate(e.target.value)}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+          </div>
+
+          <div className="form-group">
+            <label className="form-label">Heure</label>
+            <select 
+              className="form-select"
+              value={heure}
+              onChange={(e) => setHeure(e.target.value)}
+            >
+              <option>12:00</option>
+              <option>12:30</option>
+              <option>13:00</option>
+              <option>13:30</option>
+              <option>19:00</option>
+              <option>19:30</option>
+              <option>20:00</option>
+              <option>20:30</option>
+              <option>21:00</option>
+              <option>21:30</option>
+            </select>
+          </div>
+
+          <div className="form-group">
+            <label className="form-label">Nombre de convives</label>
+            <select 
+              className="form-select"
+              value={personnes}
+              onChange={(e) => setPersonnes(e.target.value)}
+            >
+              <option>1 personne</option>
+              <option>2 personnes</option>
+              <option>3 personnes</option>
+              <option>4 personnes</option>
+              <option>5 personnes</option>
+              <option>6 personnes</option>
+              <option>7 personnes</option>
+              <option>8+ personnes</option>
+            </select>
+          </div>
+
+          <div className="form-group">
+            <label className="form-label">Arrondissement (optionnel)</label>
+            <select 
+              className="form-select"
+              value={arrondissement}
+              onChange={(e) => setArrondissement(e.target.value)}
+            >
+              <option value="">Tous les arrondissements</option>
+              <option>1er - Louvre</option>
+              <option>2e - Bourse</option>
+              <option>3e - Temple</option>
+              <option>4e - Hôtel-de-Ville</option>
+              <option>5e - Panthéon</option>
+              <option>6e - Luxembourg</option>
+              <option>7e - Palais-Bourbon</option>
+              <option>8e - Élysée</option>
+              <option>9e - Opéra</option>
+              <option>10e - Entrepôt</option>
+              <option>11e - Popincourt</option>
+              <option>12e - Reuilly</option>
+              <option>13e - Gobelins</option>
+              <option>14e - Observatoire</option>
+              <option>15e - Vaugirard</option>
+              <option>16e - Passy</option>
+              <option>17e - Batignolles</option>
+              <option>18e - Butte-Montmartre</option>
+              <option>19e - Buttes-Chaumont</option>
+              <option>20e - Ménilmontant</option>
+            </select>
+          </div>
+
+          <button type="submit" className="btn-primary">
+            Voir les restaurants disponibles
+          </button>
+        </form>
+      </div>
+
+      <footer className="footer">
+        Prototype MVP — Version de démonstration
+      </footer>
     </div>
   );
 }
